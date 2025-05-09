@@ -10,8 +10,8 @@ I'm an IT student at Đông Á University with a strong interest in backend deve
 
 ## 🛠️ Technologies & Tools
 
-- **Languages:** JavaScript, Java, Python
-- **Frameworks:** Node.js, React, Spring Boot, Flutter, DJango
+- **Languages:** JavaScript, Python
+- **Frameworks:** Node.js, React, Flutter, Django
 - **Databases:** MySQL, MongoDB
 - **Tools:** Git, Postman, Docker
 
@@ -22,28 +22,9 @@ I'm an IT student at Đông Á University with a strong interest in backend deve
 - 🤖 **Machine Learning & Computer Vision** - Exploring AI applications
 - 🏗️ **NestJS & Spring Boot** - Enhancing backend skills (for school projects)
 
-## 🚀 Projects & Contributions
-
-### 🔹 Health Management App
-
-A mobile app to help users track their health, calculate BMI, get meal suggestions, and monitor progress.
-
-### 🔹 Student Management System
-
-A Flutter-based app for managing student records, including real-time search and auto-refresh functionality.
-
 ## 📫 How to Reach Me
 
 📧 **Email:** tranngoctien10304@gmail.com  
-🐙 **GitHub:** [github.com/Bancutewa](https://github.com/Bancutewa)  
-💼 **LinkedIn:** _Coming soon!_
-
-## 🎯 Goals & Interests
-
-- 🔥 Becoming proficient in full-stack development
-- 🚀 Building scalable and high-performance applications
-- 🎓 Learning Japanese (for future work opportunities)
-- 💪 Balancing tech learning with fitness goals
 
 ## 📈 GitHub Stats
 
