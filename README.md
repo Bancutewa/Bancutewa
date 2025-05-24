@@ -26,14 +26,3 @@ I'm an IT student at Đông Á University with a strong interest in backend deve
 
 📧 **Email:** tranngoctien10304@gmail.com  
 
-## 📈 GitHub Stats
-
-![Bancutewa's GitHub stats](https://github-readme-stats.vercel.app/api?username=Bancutewa&show_icons=true&theme=radical)
-
-## 🏆 Top Languages
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Bancutewa&layout=compact&theme=radical)
-
-## 🎯 Streaks & Contributions
-
-![GitHub Streak](https://github-contributor-stats.vercel.app/api?username=Bancutewa&theme=radical)
