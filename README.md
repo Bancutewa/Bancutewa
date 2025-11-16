@@ -4,9 +4,6 @@
 
 I'm an IT student at Đông Á University with a strong interest in backend development and modern web technologies. I enjoy solving problems, learning new programming paradigms, and improving my skills in software development.
 
-🌍 Passionate about coding, learning, and building impactful applications.
-💡 Always exploring new technologies to stay ahead in the tech world.
-💻 Love working with backend development and optimizing performance.
 
 ## 🛠️ Technologies & Tools
 
@@ -18,9 +15,7 @@ I'm an IT student at Đông Á University with a strong interest in backend deve
 ## 🌱 Currently Learning
 
 - 🐳 **DOCKER** - Containerization and deployment strategies
-- 📱 **Flutter** - Building cross-platform mobile applications
 - 🤖 **Machine Learning & Computer Vision** - Exploring AI applications
-- 🏗️ **NestJS & Spring Boot** - Enhancing backend skills (for school projects)
 
 ## 📫 How to Reach Me
 
