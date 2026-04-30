@@ -1,23 +1,28 @@
-# Hi there 👋, I'm Trần Ngọc Tiến
+# Hi there, I'm Trần Ngọc Tiến
 
-## 🚀 About Me
+## About Me
 
-I'm an IT student at Đông Á University with a strong interest in backend development and modern web technologies. I enjoy solving problems, learning new programming paradigms, and improving my skills in software development.
+I am an IT professional with a strong focus on backend development, AI engineering, and modern software technologies. I enjoy building scalable systems, solving complex problems, and continuously learning new technologies.
 
+Currently, I am actively researching and developing solutions in **Artificial Intelligence**, with a particular interest in **Large Language Models (LLMs)**, intelligent systems, and real-world AI applications.
 
-## 🛠️ Technologies & Tools
+## Technologies & Tools
 
-- **Languages:** JavaScript, Python
-- **Frameworks:** Node.js, React, Flutter, Django
-- **Databases:** MySQL, MongoDB
-- **Tools:** Git, Postman, Docker
+**Programming**: JavaScript, Python
+**Framework**: NestJS, ReactJS, FastAPI
+**Operation**: Cloud AWS (EC2), On-premises
+**Automation**: CI/CD, Bash script
+**Git**: Github, Gitlab
+**Containerization**: Docker
+**Database**: MySQL, PostgreSQL, MongoDB
+**AI/ML/NLP**: LangChain, LangGraph, Qdrant
+## Current Focus
 
-## 🌱 Currently Learning
+* Artificial Intelligence & Machine Learning
+* Large Language Models (LLMs)
+* Backend Architecture & APIs
+* Scalable System Design
 
-- 🐳 **DOCKER** - Containerization and deployment strategies
-- 🤖 **Machine Learning & Computer Vision** - Exploring AI applications
+## Contact
 
-## 📫 How to Reach Me
-
-📧 **Email:** tranngoctien10304@gmail.com  
-
+Email: [tranngoctien10304@gmail.com](mailto:tranngoctien10304@gmail.com)
