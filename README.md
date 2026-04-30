@@ -8,14 +8,16 @@ Currently, I am actively researching and developing solutions in **Artificial In
 
 ## Technologies & Tools
 
-**Programming**: JavaScript, Python
-**Framework**: NestJS, ReactJS, FastAPI
-**Operation**: Cloud AWS (EC2), On-premises
-**Automation**: CI/CD, Bash script
-**Git**: Github, Gitlab
-**Containerization**: Docker
-**Database**: MySQL, PostgreSQL, MongoDB
-**AI/ML/NLP**: LangChain, LangGraph, Qdrant
+**Programming:** JavaScript, Python
+**Frameworks:** NestJS, ReactJS, FastAPI
+**Operations:** Amazon Web Services (EC2), On-premise Infrastructure
+**Automation:** CI/CD, Bash Scripting
+**Git:** GitHub, GitLab
+**Containerization:** Docker
+**Databases:** MySQL, PostgreSQL, MongoDB
+**AI / ML / NLP:** LangChain, LangGraph, Qdrant
+
+
 ## Current Focus
 
 * Artificial Intelligence & Machine Learning
